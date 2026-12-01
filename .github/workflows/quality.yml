@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: dart-lang/setup-dart@v1
         with:
-          sdk: stable
+          sdk: 3.14.0
       - run: dart pub get
       - run: dart run melos run ci
       - if: matrix.os == 'blacksmith-2vcpu-ubuntu-2404'

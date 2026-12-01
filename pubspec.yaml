@@ -3,7 +3,7 @@ description: Pure Dart bindings and examples for the embedded Zvec engine.
 publish_to: none
 
 environment:
-  sdk: ">=3.13.0 <4.0.0"
+  sdk: ">=3.14.0 <4.0.0"
 
 workspace:
   - packages/dart_zvec
